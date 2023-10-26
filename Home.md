@@ -1,0 +1,5 @@
+Ce dépôt GitHub contient le code source d'un module Bachero permettant de vous envoyer un message privé via Discord lorsque vous recevez un appel sur votre téléphone fixe, ou lorsqu'un message vocal est laissé sur votre répondeur. Il contient également d'autres fonctionnalités telles que la gestion des contacts et les alertes de l'état de votre Freebox !
+
+Tout fonctionne à distance grâce à l'API de Freebox OS permettant de réaliser une multitude d'actions. Vous n'aurez qu'à vous authentifier la première fois via un appareil connecté à votre Freebox (tout est expliqué lors de l'utilisation de la commande `/callnotifier link`).
+
+Vous pouvez également selfhost ce module en configurant votre propre instance de Bachero, mais si vous ne souhaitez pas, vous pouvez utilisez [l'instance de Bachero déjà hébergée](https://discord.gg/SWkh4mk).
