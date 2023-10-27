@@ -49,3 +49,5 @@ CALLNOTIFIER_SUPABASE_KEY=<longue clé d'accès à l'API, privée, permet un acc
 cd modules
 git clone https://github.com/Freebox-Tools/bachero-call-notifier.git
 ```
+
+5. Vous devrez ensuite redémarrer votre instance de Bachero
