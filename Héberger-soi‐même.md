@@ -34,8 +34,8 @@ Vous pouvez suivre les instructions sur la [documentation de Bachero](https://ba
 
 2. Installer les dépendances
 ```sh
-npm install freebox-wrapper@1.0.4 @supabase/supabase-js@2.21.0
-# ou  : pnpm install freebox-wrapper@1.0.4 @supabase/supabase-js@2.21.0
+npm install freebox-wrapper@latest @supabase/supabase-js@2.21.0
+# ou  : pnpm install freebox-wrapper@latest @supabase/supabase-js@2.21.0
 ```
 
 3. Modifier le fichier `.env` à la racine de votre instance, et ajouter y les variables suivantes :
