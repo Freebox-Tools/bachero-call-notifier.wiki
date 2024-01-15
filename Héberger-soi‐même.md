@@ -18,7 +18,7 @@ Ces étapes permettent l'hébergement d'une instance de Bachero et du module Cal
 
 `uniquecode` | `users` | `users` | `status`
 :----:|:----:|:----:|:----:
-![image](https://github.com/el2zay/wikis/assets/41506568/5798038d-0503-4aae-b9ed-8031ee6a6dc3) | ![image_2](https://github.com/el2zay/wikis/assets/41506568/bcb073cb-9e85-4e53-be5b-4e24e3ad1e4c) | ![image_3](https://github.com/Freebox-Tools/telegram-call-notifier/assets/41506568/2599aba8-783e-4374-9643-93f65ce5a74c) | ![image_4](https://github.com/Freebox-Tools/telegram-call-notifier/assets/41506568/9f0687c9-9bc0-4dd0-8725-bde01f408723)
+![image](https://github.com/Freebox-Tools/bachero-call-notifier/assets/41506568/2ab2c939-d221-499c-a040-c367aa29bb52) | ![image_2](https://github.com/Freebox-Tools/bachero-call-notifier/assets/41506568/4f141191-58f7-4792-95c7-c430756c597d) | ![image_3](https://github.com/Freebox-Tools/telegram-call-notifier/assets/41506568/2599aba8-783e-4374-9643-93f65ce5a74c) | ![image_4](https://github.com/Freebox-Tools/telegram-call-notifier/assets/41506568/9f0687c9-9bc0-4dd0-8725-bde01f408723)
 
 5. Une fois ces tables ajoutées et configurées avec les bonnes valeurs et les bons types, rendez-vous dans "Authentification" puis dans l'onglet "Policies".
 6. Ajoutez cette règle pour chaque table de votre base de données :
