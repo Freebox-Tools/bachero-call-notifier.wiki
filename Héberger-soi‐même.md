@@ -22,7 +22,8 @@ Ces étapes permettent l'hébergement d'une instance de Bachero et du module Cal
 
 5. Une fois ces tables ajoutées et configurées avec les bonnes valeurs et les bons types, rendez-vous dans "Authentification" puis dans l'onglet "Policies".
 6. Ajoutez cette règle pour chaque table de votre base de données :
-![image](https://github.com/el2zay/wikis/assets/41506568/d3d46d07-60ec-4609-b2c2-338d03cb97a9)
+![image](https://github.com/Freebox-Tools/bachero-call-notifier/assets/41506568/9e6efcbe-f204-4eb0-8149-2db619be39c1)
+
 
 ## Création d'une instance Bachero
 
